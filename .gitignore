@@ -1,5 +1,5 @@
 # Build output
-connect-four
+connect-n
 *.o
 *.out
 

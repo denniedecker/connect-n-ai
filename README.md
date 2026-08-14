@@ -1,6 +1,6 @@
-# Connect Four AI
+# Connect N AI
 
-A command-line C++ strategy game with a computer opponent that searches future game states to choose its moves.
+A configurable Connect-N game written in C++ with an AI opponent powered by recursive minimax search.
 
 Originally developed as a university C++ course project. The project used a provided public interface/scaffolding; the board behavior, game logic, win detection, and player strategies were implemented as part of the assignment.
 
@@ -26,8 +26,8 @@ The included demo uses a 4-column by 4-level board where three connected pieces 
 Requires a C++ compiler such as `clang++` or `g++`.
 
 ```bash
-clang++ -std=c++17 main.cpp Scaffold.cpp Game.cpp Player.cpp support.cpp -o connect-four
-./connect-four
+clang++ -std=c++17 main.cpp Scaffold.cpp Game.cpp Player.cpp support.cpp -o connect-n
+./connect-n
 ```
 
 You can also use `g++` with the same arguments.
