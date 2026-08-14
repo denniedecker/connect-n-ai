@@ -1,0 +1,9 @@
+# Build output
+connect-four
+*.o
+*.out
+
+# IDE / OS files
+.DS_Store
+.vscode/
+.idea/
